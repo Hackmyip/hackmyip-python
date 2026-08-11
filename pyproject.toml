@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hackmyip"
+version = "1.0.0"
+description = "Free IP geolocation API for Python — no API key, no signup. VPN/proxy detection, DNS, WHOIS, blacklist and breach checks."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "HackMyIP" }]
+keywords = [
+  "ip-geolocation", "geolocation-api", "ip-api", "ip-lookup",
+  "vpn-detection", "proxy-detection", "whois", "dns", "blacklist", "whatismyip",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Internet",
+  "Topic :: Security",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://hackmyip.com"
+Documentation = "https://hackmyip.com/api"
+Source = "https://github.com/Hackmyip/hackmyip-python"
+
+[tool.setuptools.packages.find]
+include = ["hackmyip*"]
