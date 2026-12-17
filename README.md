@@ -60,7 +60,7 @@ hackmyip.rdns("8.8.8.8")
 ### Blacklist and breach checks
 
 ```python
-hackmyip.blacklist("8.8.8.8")          # DNSBL status across 10 lists
+hackmyip.blacklist("8.8.8.8")          # DNSBL status across 7 lists
 hackmyip.breach("someone@example.com") # known breach exposure
 ```
 
