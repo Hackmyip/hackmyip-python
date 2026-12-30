@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "hackmyip"
-version = "1.0.0"
-description = "Free IP geolocation API for Python — no API key, no signup. VPN/proxy detection, DNS, WHOIS, blacklist and breach checks."
+version = "2.0.0"
+description = "Free IP geolocation API for Python — no API key, no signup. VPN/proxy detection, DNS, WHOIS and blacklist checks."
 readme = "README.md"
 requires-python = ">=3.8"
 license = { text = "MIT" }

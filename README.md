@@ -2,7 +2,7 @@
 
 **Free IP geolocation API for Python — no API key, no signup.**
 
-A dependency-free Python client for [HackMyIP](https://hackmyip.com?utm_source=github&utm_medium=readme&utm_content=intro): IP geolocation, VPN/proxy detection, DNS and WHOIS lookups, DNSBL blacklist checks and email breach checks.
+A dependency-free Python client for [HackMyIP](https://hackmyip.com?utm_source=github&utm_medium=readme&utm_content=intro): IP geolocation, VPN/proxy detection, DNS and WHOIS lookups, and DNSBL blacklist checks.
 
 Standard library only. No API key. No account. No rate-limit headers to babysit.
 
@@ -57,11 +57,10 @@ hackmyip.whois("example.com")
 hackmyip.rdns("8.8.8.8")
 ```
 
-### Blacklist and breach checks
+### Blacklist check
 
 ```python
 hackmyip.blacklist("8.8.8.8")          # DNSBL status across 7 lists
-hackmyip.breach("someone@example.com") # known breach exposure
 ```
 
 ### Uptime check
@@ -102,7 +101,6 @@ except HackMyIPError as exc:
 | `my_ip()` | `GET /api/ip` | Your IP, location, network, privacy score |
 | `lookup(ip)` | `GET /api/lookup` | Geolocation, ASN, ISP for any IP |
 | `score(ip=None)` | `GET /api/score` | Privacy grade, VPN/proxy/datacenter class |
-| `breach(email)` | `GET /api/breach` | Breach exposure for an email |
 | `dns(domain, type=None)` | `GET /api/dns` | DNS records |
 | `whois(domain)` | `GET /api/whois` | Registration data |
 | `rdns(ip)` | `GET /api/rdns` | Reverse DNS (PTR) |

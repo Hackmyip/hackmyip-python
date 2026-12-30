@@ -20,14 +20,13 @@ import urllib.parse
 import urllib.request
 from typing import Any, Dict, Iterable, List, Optional
 
-__version__ = "1.0.0"
+__version__ = "2.0.0"
 __all__ = [
     "Client",
     "HackMyIPError",
     "my_ip",
     "lookup",
     "score",
-    "breach",
     "dns",
     "whois",
     "rdns",
@@ -138,10 +137,6 @@ class Client:
         """
         return self._request("/api/score", {"ip": ip})
 
-    def breach(self, email: str) -> Dict[str, Any]:
-        """Check an email address against known breach data."""
-        return self._request("/api/breach", {"email": email})
-
     def dns(self, domain: str, type: Optional[str] = None) -> Dict[str, Any]:
         """DNS records for a domain. ``type`` defaults to the API's own default."""
         return self._request("/api/dns", {"domain": domain, "type": type})
@@ -190,11 +185,6 @@ def lookup(ip: str) -> Dict[str, Any]:
 def score(ip: Optional[str] = None) -> Dict[str, Any]:
     """Privacy grade and VPN / proxy / datacenter classification."""
     return _default.score(ip)
-
-
-def breach(email: str) -> Dict[str, Any]:
-    """Check an email address against known breach data."""
-    return _default.breach(email)
 
 
 def dns(domain: str, type: Optional[str] = None) -> Dict[str, Any]:
